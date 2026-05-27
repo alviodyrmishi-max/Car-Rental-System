@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="500.0"
+            prefWidth="800.0"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.carrentalsystem.Controller"
+            style="-fx-background-color: linear-gradient(to bottom right, #0f172a, #1e293b);">
+
+   <children>
+
+      <!-- LOGIN CARD -->
+      <VBox alignment="CENTER"
+            layoutX="220"
+            layoutY="70"
+            prefHeight="340"
+            prefWidth="360"
+            spacing="20"
+            style="-fx-background-color: rgba(255,255,255,0.08);
+                     -fx-background-radius: 25;
+                     -fx-padding: 35;
+                     -fx-border-color: rgba(255,255,255,0.15);
+                     -fx-border-radius: 25;
+                     -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 20,0,0,8);">
+
+         <!-- TITLE -->
+         <Label text="CAR RENTAL SYSTEM"
+                style="-fx-text-fill: white;
+                          -fx-font-size: 28;
+                          -fx-font-weight: bold;" />
+
+         <Label text="Admin Login"
+                style="-fx-text-fill: #cbd5e1;
+                          -fx-font-size: 16;" />
+
+         <!-- USERNAME -->
+         <TextField fx:id="usernameField"
+                    prefHeight="45"
+                    prefWidth="260"
+                    promptText="Enter username"
+                    style="-fx-background-color: white;
+                              -fx-background-radius: 14;
+                              -fx-font-size: 14;
+                              -fx-padding: 10;" />
+
+         <!-- PASSWORD -->
+         <PasswordField fx:id="passwordField"
+                        prefHeight="45"
+                        prefWidth="260"
+                        promptText="Enter password"
+                        style="-fx-background-color: white;
+                                  -fx-background-radius: 14;
+                                  -fx-font-size: 14;
+                                  -fx-padding: 10;" />
+
+         <!-- LOGIN BUTTON -->
+         <Button text="LOGIN"
+                 onAction="#login"
+                 prefWidth="260"
+                 prefHeight="45"
+                 style="-fx-background-color: linear-gradient(to right, #2563eb, #3b82f6);
+                           -fx-text-fill: white;
+                           -fx-font-size: 16;
+                           -fx-font-weight: bold;
+                           -fx-background-radius: 14;
+                           -fx-cursor: hand;
+                           -fx-effect: dropshadow(gaussian, rgba(37,99,235,0.5), 10,0,0,4);" />
+
+         <!-- MESSAGE -->
+         <Label fx:id="messageLabel"
+                style="-fx-text-fill: #facc15;
+                          -fx-font-size: 14;
+                          -fx-font-weight: bold;" />
+
+      </VBox>
+
+   </children>
+</AnchorPane>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="550.0"
+            prefWidth="850.0"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.carrentalsystem.ControllerCustomer2"
+            style="-fx-background-color: #0f172a;">
+
+    <!-- HEADER -->
+    <Label text="CUSTOMER MANAGEMENT"
+           layoutX="250"
+           layoutY="20"
+           style="-fx-text-fill: white;
+                  -fx-font-size: 26px;
+                  -fx-font-weight: bold;" />
+
+    <!-- BACK BUTTON -->
+    <Button fx:id="backButton"
+            text="← Back"
+            onAction="#goBack"
+            layoutX="20"
+            layoutY="20"
+            style="-fx-background-color: #2563eb;
+                   -fx-text-fill: white;
+                   -fx-background-radius: 10;
+                   -fx-font-weight: bold;
+                   -fx-padding: 6 14;" />
+
+    <!-- MAIN CARD CONTAINER -->
+    <VBox layoutX="30"
+          layoutY="80"
+          prefWidth="780"
+          prefHeight="430"
+          style="-fx-background-color: #f8fafc;
+                 -fx-background-radius: 18;
+                 -fx-padding: 15;
+                 -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 20,0,0,6);">
+
+        <!-- TABLE -->
+        <TableView fx:id="customerTable"
+                   prefWidth="750"
+                   prefHeight="400"
+                   style="-fx-background-color: white;
+                          -fx-border-color: transparent;
+                          -fx-table-cell-border-color: transparent;
+                          -fx-padding: 5;">
+
+            <columns>
+
+                <TableColumn fx:id="idCol"
+                             text="ID"
+                             prefWidth="80"
+                             style="-fx-alignment: CENTER;" />
+
+                <TableColumn fx:id="nameCol"
+                             text="Full Name"
+                             prefWidth="200" />
+
+                <TableColumn fx:id="emailCol"
+                             text="Email Address"
+                             prefWidth="280" />
+
+                <TableColumn fx:id="phoneCol"
+                             text="Phone"
+                             prefWidth="160" />
+
+            </columns>
+
+        </TableView>
+
+    </VBox>
+
+</AnchorPane>

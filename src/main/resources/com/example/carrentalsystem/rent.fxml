@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane style="-fx-background-color: #0f172a;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.carrentalsystem.RentController">
+
+    <!-- ================= TOP HEADER ================= -->
+    <top>
+        <HBox spacing="10" style="-fx-padding: 15;                      -fx-background-color: #111827;                      -fx-alignment: center;">
+
+            <Label style="-fx-text-fill: white;                           -fx-font-size: 20px;                           -fx-font-weight: bold;" text="RENTAL MANAGEMENT DASHBOARD" />
+        </HBox>
+    </top>
+    <!-- ================= CENTER TABLE CARD ================= -->
+    <center>
+        <VBox style="-fx-padding: 20;">
+
+            <VBox style="-fx-background-color: white;                          -fx-background-radius: 16;                          -fx-padding: 15;                          -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 15,0,0,6);">
+
+                <TableView fx:id="rentalsTable" style="-fx-background-color: transparent;                                   -fx-border-color: transparent;">
+
+                    <columns>
+                        <TableColumn fx:id="colId" prefWidth="60" text="ID" />
+                        <TableColumn fx:id="colCustomer" prefWidth="160" text="Customer" />
+                        <TableColumn fx:id="colCar" prefWidth="140" text="Car" />
+                        <TableColumn fx:id="colRentDate" prefWidth="160" text="Rent Date" />
+                        <TableColumn fx:id="colReturnDate" prefWidth="160" text="Return Date" />
+                        <TableColumn fx:id="colStatus" prefWidth="120" text="Status" />
+                    </columns>
+
+                </TableView>
+
+            </VBox>
+
+        </VBox>
+    </center>
+
+    <!-- ================= RIGHT ACTION PANEL ================= -->
+    <right>
+        <VBox spacing="12" style="-fx-padding: 20;                      -fx-background-color: #111827;                      -fx-min-width: 180;">
+
+            <Label style="-fx-text-fill: white;                           -fx-font-size: 14;                           -fx-font-weight: bold;" text="ACTIONS" />
+
+            <Button fx:id="btnReturn" onAction="#markReturned" prefWidth="140" style="-fx-background-color: #22c55e;                            -fx-text-fill: white;                            -fx-background-radius: 10;" text="Mark Returned" />
+
+            <Button fx:id="btnDelete" onAction="#deleteRental" prefWidth="140" style="-fx-background-color: #ef4444;                            -fx-text-fill: white;                            -fx-background-radius: 10;" text="Delete Rental" />
+
+            <Button fx:id="backButton" onAction="#goBack" prefWidth="140" style="-fx-background-color: #6b7280;                            -fx-text-fill: white;                            -fx-background-radius: 10;" text="Back" />
+
+        </VBox>
+    </right>
+
+</BorderPane>

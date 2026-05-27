@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane fx:id="rootPane"
+            prefHeight="500.0"
+            prefWidth="800.0"
+            xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.carrentalsystem.ControllerDash"
+            style="-fx-background-color: linear-gradient(to bottom right, #0f172a, #1e293b);">
+
+   <children>
+
+      <!-- MAIN CARD -->
+      <VBox alignment="CENTER"
+            layoutX="170"
+            layoutY="60"
+            prefHeight="360"
+            prefWidth="460"
+            spacing="22"
+            style="-fx-background-color: rgba(255,255,255,0.08);
+                   -fx-background-radius: 25;
+                   -fx-padding: 35;
+                   -fx-border-color: rgba(255,255,255,0.15);
+                   -fx-border-radius: 25;
+                   -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 20,0,0,8);">
+
+         <!-- TITLE -->
+         <Label text="DYRMISHI RENTAL"
+                style="-fx-text-fill: white;
+                       -fx-font-size: 34;
+                       -fx-font-weight: bold;" />
+
+         <!-- SUBTITLE -->
+         <Label text="Manage cars, customers and rentals easily"
+                wrapText="true"
+                style="-fx-text-fill: #cbd5e1;
+                       -fx-font-size: 16;" />
+
+         <!-- BUTTONS -->
+
+         <Button mnemonicParsing="false"
+                 onAction="#openCars"
+                 prefWidth="240"
+                 prefHeight="45"
+                 text="Manage Cars"
+                 style="-fx-background-color: linear-gradient(to right, #2563eb, #3b82f6);
+                        -fx-text-fill: white;
+                        -fx-font-size: 16;
+                        -fx-font-weight: bold;
+                        -fx-background-radius: 14;
+                        -fx-cursor: hand;" />
+
+         <Button mnemonicParsing="false"
+                 onAction="#openCostumer"
+                 prefWidth="240"
+                 prefHeight="45"
+                 text="Customers"
+                 style="-fx-background-color: linear-gradient(to right, #0ea5e9, #38bdf8);
+                        -fx-text-fill: white;
+                        -fx-font-size: 16;
+                        -fx-font-weight: bold;
+                        -fx-background-radius: 14;
+                        -fx-cursor: hand;" />
+
+         <Button mnemonicParsing="false"
+                 onAction="#openRentals"
+                 prefWidth="240"
+                 prefHeight="45"
+                 text="Rentals"
+                 style="-fx-background-color: linear-gradient(to right, #22c55e, #4ade80);
+                        -fx-text-fill: white;
+                        -fx-font-size: 16;
+                        -fx-font-weight: bold;
+                        -fx-background-radius: 14;
+                        -fx-cursor: hand;" />
+
+         <Button fx:id="logoutButton"
+                 mnemonicParsing="false"
+                 onAction="#logout"
+                 prefWidth="240"
+                 prefHeight="45"
+                 text="Logout"
+                 style="-fx-background-color: linear-gradient(to right, #ef4444, #f87171);
+                        -fx-text-fill: white;
+                        -fx-font-size: 16;
+                        -fx-font-weight: bold;
+                        -fx-background-radius: 14;
+                        -fx-cursor: hand;" />
+
+      </VBox>
+
+   </children>
+</AnchorPane>
